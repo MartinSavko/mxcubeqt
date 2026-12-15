@@ -3,12 +3,12 @@ name: mxcubeqt
 channels:
   - conda-forge
 dependencies:
-  - python=3.10,<3.12
+  - python>3.10,<3.13
   - python-ldap=3.4.3
   - openjdk=11
   - pyqtgraph=0.13
   - pip
-  - poetry ==2.2.1
+  - poetry ==2.5.1
   # Uncomment as appropriate for demo environments
   # Put paths to repositories and PyQt and uncomment:
   - pip:
